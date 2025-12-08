@@ -2,11 +2,16 @@ import React, { useState } from "react";
 import IS from "../assets/img/IS.png";
 import GU from '../assets/img/GU.png'
 import DA from '../assets/img/DA.png'
+import Cards from "./Cards";
+import Banner from "./Banner";
+import Blog from "./Blog";
 
 const Hero = () => {
   const [current, setCurrent] = useState(0);
 
   return (
+
+    <>
     <div className="max-w-7xl mx-auto px-4 py-8">
       <div className="bg-gray-100 rounded-lg shadow-md overflow-hidden">
 
@@ -87,6 +92,15 @@ const Hero = () => {
 
       </div>
     </div>
+
+
+    <Cards/>
+    <Banner/>
+    <Blog/>
+
+
+
+    </>
   );
 };
 

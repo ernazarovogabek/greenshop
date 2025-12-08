@@ -69,11 +69,7 @@ const Header = () => {
         )}
       </header>
 
-      
-      <Hero />
-      <Cards />
-      <Banner />
-      <Blog />
+     
     </>
   );
 };

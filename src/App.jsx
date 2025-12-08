@@ -4,19 +4,33 @@ import Layout from './components/Layout'
 import Cards from './components/Cards'
 import Blog from  './components/Blog'
 import Banner from './components/Banner'
+import Hero from './components/Hero'
+import LikePage from './page/LikePage'
+import Blogpage from './page/Blogpage'
 
 const App = () => {
   return (
    <>
    <Routes>
    <Route path='/' element={<Layout/>}>
-   
+    <Route index element={<Hero/>} /> 
    
    <Route path='cards' element={<Cards/>} />
    
    
    <Route path='banner' element={<Banner/>} />
-   <Route path='blog' element={<Blog/>} />
+   <Route path='/blog' element={<Blog/>} />
+
+
+
+
+
+
+
+
+
+   <Route path='/likepage' element={<LikePage/>} />
+   <Route path='/blog/:id' element={<Blogpage/>} />
    
    </Route>
    </Routes>

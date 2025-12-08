@@ -82,7 +82,7 @@ const Footer = () => {
             </div>
             <div className="flex flex-wrap justify-center md:justify-start gap-6 text-sm text-gray-700">
               <div className="flex items-center gap-2 text-center md:text-left">
-                <i class="fa-solid fa-location-dot"></i>
+                <i className="fa-solid fa-location-dot"></i>
                 <span className="whitespace-nowrap">70 West Buckingham Ave.</span>
                 <span className="hidden md:inline">Farmingdale, NY 11735</span>
               </div>
@@ -91,7 +91,7 @@ const Footer = () => {
                 <span>contact@greenshop.com</span>
               </div>
               <div className="flex items-center gap-2">
-                <i class="fa-solid fa-phone"></i>
+                <i className="fa-solid fa-phone"></i>
                 <span>+88 01911 717 490</span>
               </div>
             </div>
